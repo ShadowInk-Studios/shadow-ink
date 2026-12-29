@@ -8,7 +8,7 @@ FPS low poly em primeira pessoa, para Windows. Jogue sozinho contra bots ou onli
 
 ## Jogar com amigos
 
-Quem cria a partida recebe um código. Os amigos aparecem no lobby conforme entram, cada um escolhe o seu time, e todos vão juntos para o mapa.
+Quem cria a partida recebe um código. Os amigos aparecem no lobby conforme entram, cada um clica na lista do time em que quer jogar, e todos vão juntos para o mapa.
 
 ![Lobby com o código da partida e os dois times](imagens/lobby.jpg)
 
@@ -21,7 +21,7 @@ Quem cria a partida recebe um código. Os amigos aparecem no lobby conforme entr
 3. Os amigos clicam em **Entrar** e digitam o código.
 4. Quando todos estiverem no lobby, quem criou clica em **Iniciar partida**.
 
-As vagas livres ficam com bots, até completar 10 contra 10.
+Quem criou a partida adiciona ou tira bots em cada time, até 10 contra 10. As vagas sem bot ficam vazias.
 
 ## Team Deathmatch
 
