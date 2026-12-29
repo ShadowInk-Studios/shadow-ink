@@ -1,12 +1,59 @@
 # Shadow Ink
 
-FPS low poly em primeira pessoa, para Windows. Este repositório guarda só o jogo pronto.
+FPS low poly em primeira pessoa, para Windows. Jogue sozinho contra bots ou online com seus amigos.
 
 **[Baixar o instalador](https://github.com/ShadowInk-Studios/shadow-ink/releases/latest/download/InstalarShadowInk.exe)**
 
+![Menu do Shadow Ink](imagens/menu.jpg)
+
+## Jogar com amigos
+
+Quem cria a partida recebe um código. Os amigos aparecem no lobby conforme entram, cada um escolhe o seu time, e todos vão juntos para o mapa.
+
+![Lobby com o código da partida e os dois times](imagens/lobby.jpg)
+
+| No mesmo time, nome em verde | No outro time, nome em rosa |
+| --- | --- |
+| ![Amigo no mesmo time](imagens/coop-mesmo-time.jpg) | ![Jogador do outro time](imagens/coop-adversario.jpg) |
+
+1. No menu, abra **Jogar com amigos** e digite o seu nome.
+2. Um jogador clica em **Criar partida** e manda o código para os outros.
+3. Os amigos clicam em **Entrar** e digitam o código.
+4. Quando todos estiverem no lobby, quem criou clica em **Iniciar partida**.
+
+As vagas livres ficam com bots, até completar 10 contra 10.
+
+## Team Deathmatch
+
+Polícia contra terroristas, em um mapa com contêineres, vidros que quebram e veículos para usar.
+
+![Tiroteio perto dos vidros](imagens/tiroteio.jpg)
+
+| Tanque | Helicóptero |
+| --- | --- |
+| ![Tanque de guerra na base](imagens/tanque.jpg) | ![Helicóptero voando](imagens/helicoptero.jpg) |
+| **Cabine do helicóptero** | **Hummer à noite** |
+| ![Cabine do helicóptero](imagens/cabine.jpg) | ![Dentro do Hummer, com os faróis ligados](imagens/hummer.jpg) |
+
+O clima muda durante a partida, com chuva, trovões e raios que explodem onde caem. Também dá para jogar de dia ou de noite.
+
+| Tempestade | Noite |
+| --- | --- |
+| ![Tempestade no mapa](imagens/tempestade.jpg) | ![Estrada iluminada à noite](imagens/noite.jpg) |
+
+## Stand de tiro
+
+Um lugar para testar as 40 armas, os acessórios, as granadas e os veículos.
+
+![Parede de armas do stand de tiro](imagens/stand.jpg)
+
+## Instalar e atualizar
+
 1. Abra o instalador. Ele baixa o jogo, cria os atalhos e abre o Shadow Ink.
 2. Das próximas vezes, use o atalho. Se houver versão nova, ela é instalada antes de o jogo abrir.
-3. Para jogar com amigos: **Jogar com amigos**, **Entrar**, e digite o código da partida.
+3. Para jogar juntos, todos precisam estar na mesma versão.
 
 O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura digital.
 Para remover: Configurações, Aplicativos, Shadow Ink.
+
+Este repositório guarda só o jogo pronto.
