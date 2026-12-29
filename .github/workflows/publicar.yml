@@ -17,10 +17,11 @@ jobs:
         run: |
           set -euo pipefail
           n=$(tr -dc '0-9' < jogo/versao.txt)
-          test -n "$n" && test -f jogo/ShadowInk.exe
+          nome=$(tr -dc '0-9.' < jogo/nome.txt)
+          test -n "$n" && test -n "$nome" && test -f jogo/ShadowInk.exe
           zip="$PWD/ShadowInk.zip"
           (cd jogo && zip -q -9 -r "$zip" .)
-          printf '%s\n%s\n%s\n' "$n" ShadowInk.zip "$(sha256sum ShadowInk.zip | cut -d' ' -f1)" > versao.txt
-          gh release create "v$n" --draft --title "Versão $n" --notes "Quem já tem o jogo recebe esta versão ao abrir." ShadowInk.zip versao.txt InstalarShadowInk.exe
+          printf '%s\n%s\n%s\n%s\n' "$n" ShadowInk.zip "$(sha256sum ShadowInk.zip | cut -d' ' -f1)" "$nome" > versao.txt
+          gh release create "v$nome" --draft --title "Versão $nome" --notes "Quem já tem o jogo recebe esta versão ao abrir." ShadowInk.zip versao.txt InstalarShadowInk.exe
           # Só fica visível quando os três arquivos já estão lá.
-          gh release edit "v$n" --draft=false --latest
+          gh release edit "v$nome" --draft=false --latest
