@@ -1,0 +1,30 @@
+﻿Sons gravados usados no LOWGUN
+
+Todos vieram do OpenGameArt com licença CC0 1.0 (domínio público, https://creativecommons.org/publicdomain/zero/1.0/).
+Conferido em 29/12/2026. O crédito não é obrigatório; fica aqui em agradecimento.
+
+Tiros: The Free Firearm Sound Library, de Ben Jaszczak, Brian Nelson, Kevin Heras e Matthew Nanney
+  https://opengameart.org/content/the-free-firearm-sound-library (Prepared SFX Library.7z)
+Recargas e manuseio:
+  https://opengameart.org/content/handgun-reload-sound-effect (reload.wav)
+  https://opengameart.org/content/gun-reload-sounds (gunreload1.wav, assaultriflereload1_0.wav, shotguncock_0.wav)
+  https://opengameart.org/content/shotgun-reload-sound-effects (shotgunsounds.zip)
+  https://opengameart.org/content/gun-reload-sound-effects (clipload1.wav, clipload2.wav)
+Explosões, canhão, metralhadora, granadas e trovão:
+  https://opengameart.org/content/25-cc0-bang-firework-sfx
+  https://opengameart.org/content/muffled-distant-explosion (NenadSimic)
+  e os tiros da biblioteca acima
+Impactos, vidro, madeira, pedra, metal, portas e quedas:
+  https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+  https://opengameart.org/content/100-cc0-sfx
+  https://opengameart.org/content/100-cc0-sfx-2 (também o trovão distante, os passos na madeira e o motor a diesel)
+Passos na areia e na pedra:
+  https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+Chuva, trovão e vento:
+  https://opengameart.org/content/rain-loopable
+  https://opengameart.org/content/rain-long-thunder
+  https://opengameart.org/content/wind-whoosh-loop
+Veículos:
+  https://opengameart.org/content/helicopter-sounds
+  https://opengameart.org/content/car-engine-start-01
+  https://opengameart.org/content/racing-car-engine-sound-loops

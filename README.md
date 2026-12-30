@@ -41,6 +41,20 @@ O clima muda durante a partida, com chuva, trovões e raios que explodem onde ca
 | --- | --- |
 | ![Tempestade no mapa](imagens/tempestade.jpg) | ![Estrada iluminada à noite](imagens/noite.jpg) |
 
+## Dominação
+
+Três pontos no mapa, A, B e C. O time que segura mais pontos soma mais rápido. Dá para jogar nos mapas Arena, Vila e Cidade.
+
+![Capturando um ponto na Vila](imagens/dominacao.jpg)
+
+## Cenário que quebra de vez
+
+Derrube os pilares e a casa ou o prédio desaba, e nada volta até o fim da partida. Às vezes, caças bombardeiam uma parte do mapa.
+
+| Cidade | Prédio desabando |
+| --- | --- |
+| ![Avenida do mapa Cidade](imagens/cidade.jpg) | ![Prédio desabando na Cidade](imagens/predio.jpg) |
+
 ## Stand de tiro
 
 Um lugar para testar as 40 armas, os acessórios, as granadas e os veículos.
