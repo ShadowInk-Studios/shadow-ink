@@ -49,11 +49,19 @@ Três pontos no mapa, A, B e C. O time que segura mais pontos soma mais rápido.
 
 ## Cenário que quebra de vez
 
-Derrube os pilares e a casa ou o prédio desaba, e nada volta até o fim da partida. Às vezes, caças bombardeiam uma parte do mapa.
+Derrube os pilares e a casa ou o prédio desaba, e nada volta até o fim da partida.
 
 | Cidade | Prédio desabando |
 | --- | --- |
 | ![Avenida do mapa Cidade](imagens/cidade.jpg) | ![Prédio desabando na Cidade](imagens/predio.jpg) |
+
+## Eventos durante a partida
+
+Cada partida tem até três eventos, em ordem sorteada: um bombardeio de caças, uma tempestade de areia, que diminui a visão de todos, e um helicóptero inimigo, que ataca os dois times e pode ser derrubado.
+
+| Tempestade de areia | Helicóptero inimigo |
+| --- | --- |
+| ![Tempestade de areia na Arena](imagens/areia.jpg) | ![Helicóptero inimigo mirando na Cidade](imagens/helicoptero-inimigo.jpg) |
 
 ## Stand de tiro
 
@@ -71,5 +79,7 @@ O jogo se chamava Shadow Ink. Quem já tinha instalado não precisa baixar de no
 
 O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura digital.
 Para remover: Configurações, Aplicativos, LOWGUN.
+
+Música: [Legionnaire (Original)](https://www.scottbuckley.com.au/library/legionnaire/), de Scott Buckley, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Este repositório guarda só o jogo pronto.
