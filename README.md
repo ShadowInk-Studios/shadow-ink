@@ -1,10 +1,10 @@
-# Shadow Ink
+# LOWGUN
 
-FPS low poly em primeira pessoa, para Windows. Jogue sozinho contra bots ou online com seus amigos.
+FPS low poly em primeira pessoa, para Windows, feito pela Shadow Ink Studios. Jogue sozinho contra bots ou online com seus amigos.
 
-**[Baixar o instalador](https://github.com/ShadowInk-Studios/shadow-ink/releases/latest/download/InstalarShadowInk.exe)**
+**[Baixar o instalador](https://github.com/ShadowInk-Studios/shadow-ink/releases/latest/download/InstalarLOWGUN.exe)**
 
-![Menu do Shadow Ink](imagens/menu.jpg)
+![Menu do LOWGUN](imagens/menu.jpg)
 
 ## Jogar com amigos
 
@@ -49,11 +49,13 @@ Um lugar para testar as 40 armas, os acessórios, as granadas e os veículos.
 
 ## Instalar e atualizar
 
-1. Abra o instalador. Ele baixa o jogo, cria os atalhos e abre o Shadow Ink.
+1. Abra o instalador. Ele baixa o jogo, cria os atalhos e abre o LOWGUN.
 2. Das próximas vezes, use o atalho. Se houver versão nova, ela é instalada antes de o jogo abrir.
 3. Para jogar juntos, todos precisam estar na mesma versão.
 
+O jogo se chamava Shadow Ink. Quem já tinha instalado não precisa baixar de novo: ao abrir, ele se atualiza, muda de nome e mantém o seu nome e as suas configurações.
+
 O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura digital.
-Para remover: Configurações, Aplicativos, Shadow Ink.
+Para remover: Configurações, Aplicativos, LOWGUN.
 
 Este repositório guarda só o jogo pronto.
