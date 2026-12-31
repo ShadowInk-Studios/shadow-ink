@@ -1,10 +1,15 @@
-Música usada no LOWGUN
+Músicas usadas no LOWGUN
 
 'Legionnaire (Original)' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 
 Página da faixa: https://www.scottbuckley.com.au/library/legionnaire/
+
+'Pariah' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+
+Página da faixa: https://www.scottbuckley.com.au/library/pariah/
+
 Licença: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
 Conferido em 30/12/2026.
 
-Mudanças feitas: a faixa foi convertida para outro formato de áudio, e o jogo abaixa, aumenta e interrompe o volume dela.
+Mudanças feitas: as faixas foram convertidas para outro formato de áudio, e o jogo abaixa, aumenta e interrompe o volume delas.
 O autor não patrocina nem endossa este jogo.

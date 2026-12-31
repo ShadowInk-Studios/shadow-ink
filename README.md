@@ -6,6 +6,20 @@ FPS low poly em primeira pessoa, para Windows, feito pela Shadow Ink Studios. Jo
 
 ![Menu do LOWGUN](imagens/menu.jpg)
 
+## Novidades da 0.11.0
+
+- **Cidade e Vila refeitas:** prédios de tijolo e casas com janelas, toldos e vigas, ruas com relevo, carros, ônibus e caçambas novos. Os prédios e as casas continuam desabando.
+- **Escolha antes de entrar:** um mapa visto de cima mostra onde nascer, e você escolhe a classe e as armas. Ele volta sempre que você morre.
+- **Quatro classes:** Assalto, Médico, Engenheiro e Batedor.
+- **Arsenal com níveis:** cada arma sobe de nível com abates e libera acessórios.
+- **Estamina e tela de jogo nova.**
+- **Controles que mudaram:** segurar Q ou E vira a arma para o lado, e a troca rápida de arma a pé passou de Q para V.
+- **Segunda música na trilha:** Pariah, de Scott Buckley.
+
+| Escolha de onde nascer | Arsenal |
+| --- | --- |
+| ![Mapa visto de cima com os lugares para nascer](imagens/nascer.jpg) | ![Arsenal com os acessórios de uma arma](imagens/arsenal.jpg) |
+
 ## Jogar com amigos
 
 Quem cria a partida recebe um código. Os amigos aparecem no lobby conforme entram, cada um clica na lista do time em que quer jogar, e todos vão juntos para o mapa.
@@ -45,7 +59,7 @@ O clima muda durante a partida, com chuva, trovões e raios que explodem onde ca
 
 Três pontos no mapa, A, B e C. O time que segura mais pontos soma mais rápido. Dá para jogar nos mapas Arena, Vila e Cidade.
 
-![Capturando um ponto na Vila](imagens/dominacao.jpg)
+![Dominação na Vila](imagens/dominacao.jpg)
 
 ## Cenário que quebra de vez
 
@@ -80,6 +94,6 @@ O jogo se chamava Shadow Ink. Quem já tinha instalado não precisa baixar de no
 O Windows pode avisar que o programa é desconhecido, porque ele não tem assinatura digital.
 Para remover: Configurações, Aplicativos, LOWGUN.
 
-Música: [Legionnaire (Original)](https://www.scottbuckley.com.au/library/legionnaire/), de Scott Buckley, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Música: [Legionnaire (Original)](https://www.scottbuckley.com.au/library/legionnaire/) e [Pariah](https://www.scottbuckley.com.au/library/pariah/), de Scott Buckley, licença [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 Este repositório guarda só o jogo pronto.
