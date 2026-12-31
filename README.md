@@ -6,15 +6,15 @@ FPS low poly em primeira pessoa, para Windows, feito pela Shadow Ink Studios. Jo
 
 ![Menu do LOWGUN](imagens/menu.jpg)
 
-## Novidades da 0.11.0
+## Novidades da 0.12.0
 
-- **Cidade e Vila refeitas:** prédios de tijolo e casas com janelas, toldos e vigas, ruas com relevo, carros, ônibus e caçambas novos. Os prédios e as casas continuam desabando.
-- **Escolha antes de entrar:** um mapa visto de cima mostra onde nascer, e você escolhe a classe e as armas. Ele volta sempre que você morre.
-- **Quatro classes:** Assalto, Médico, Engenheiro e Batedor.
-- **Arsenal com níveis:** cada arma sobe de nível com abates e libera acessórios.
-- **Estamina e tela de jogo nova.**
-- **Controles que mudaram:** segurar Q ou E vira a arma para o lado, e a troca rápida de arma a pé passou de Q para V.
-- **Segunda música na trilha:** Pariah, de Scott Buckley.
+- **Inclinar o corpo:** segure Q ou E para sair da quina com a cabeça e a arma, com as pernas protegidas pela parede.
+- **Assalto com C4:** plante com a tecla 3 em paredes, no chão ou em veículos, e exploda com o controle remoto na tecla 4.
+- **Médico:** kit que cura os amigos e a si mesmo, e desfibrilador que traz de volta quem caiu.
+- **Engenheiro:** maçarico que conserta veículos, e bazuca.
+- **Batedor:** a bala da sniper não cai com a distância.
+- **Mira de ponto vermelho alinhada com o tiro.**
+- **Classes, mapa antes de entrar e arsenal com níveis,** que chegaram na 0.11.0:
 
 | Escolha de onde nascer | Arsenal |
 | --- | --- |
