@@ -6,7 +6,11 @@ FPS low poly em primeira pessoa, para Windows, feito pela Shadow Ink Studios. Jo
 
 ![Menu do LOWGUN](imagens/menu.jpg)
 
-## Novidades da 0.12.0
+## Novidades da 0.13.0
+
+- **Assistência:** acertou um inimigo e ele morreu de outra coisa? Você ganha 50 XP e a assistência aparece no placar.
+
+Na 0.12.0 chegaram:
 
 - **Inclinar o corpo:** segure Q ou E para sair da quina com a cabeça e a arma, com as pernas protegidas pela parede.
 - **Assalto com C4:** plante com a tecla 3 em paredes, no chão ou em veículos, e exploda com o controle remoto na tecla 4.
